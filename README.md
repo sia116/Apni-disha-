@@ -1,17 +1,23 @@
 # Apni Disha – Career Guidance Website
 
-## About
+## About the Project
+
 Apni Disha is a career guidance website
-for students and fresh graduates.
+designed to help students and fresh graduates
+explore different career options.
 
-## Features
-- Homepage
+## Main Features
+
+- Student Registration and Login
 - Career Options
-- Career Details
-- AI Career Suggestions
-- Learning Guidance
+- Career Details and Learning Paths
+- AI-Based Career Suggestions
+- Save Student Interests
+- Save Suggested Career Paths
+- View Saved Suggestions After Login
 
-## Technologies
+## Technologies Used
+
 - React.js
 - CSS
 - Node.js
@@ -19,6 +25,18 @@ for students and fresh graduates.
 - MongoDB
 - Google Gemini API
 
-## Goal
-To help students explore career options
-and understand the skills required.
+## AI Integration
+
+Google Gemini API will provide career suggestions
+based on students' interests.
+
+## Database
+
+MongoDB will store student account information,
+interests, and suggested career paths.
+
+## Project Goal
+
+To help students explore career options and
+keep their career guidance information saved
+for future visits.
